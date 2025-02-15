@@ -13,7 +13,7 @@ C#のWindows向けアプリケーションです。
   * visual studio 2019でビルド
   * 実行
 
-### ダウンロード
+### ダウンロードしてビルドする場合
 * [トップページ](https://github.com/rsna6ce/dem_to_stl)の緑の`<> Code`ボタンを押す
 * Download ZIPを押す
 * ダウンロードしたzipファイルをすべて展開する

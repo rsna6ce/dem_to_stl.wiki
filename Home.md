@@ -22,6 +22,10 @@ C#のWindows向けアプリケーションです。
     * Windows10/11環境ならビルドできるはず（WARNINGが出ても大丈夫です。エラーが出たらごめんなさい）
 * `dem_to_stl\bin\Release`フォルダの中の`dem_to_stl.exe`をダブルクリックして実行する
 
+### ビルド済みプログラムをそのまま使う場合
+* [dem_to_stl.zip](https://github.com/user-attachments/files/18809069/dem_to_stl.zip) \
+（※動くかどうか未検証です。たぶん大丈夫）
+
 ## 使い方
 * Quickmapにアクセス　https://quickmap.lroc.asu.edu/ \
 ![image](https://github.com/user-attachments/assets/2d74a73d-7633-47e8-9a5e-5e085f517b69)
